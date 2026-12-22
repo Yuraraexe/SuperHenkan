@@ -17,3 +17,16 @@ vk1D & vk1C::return
 ; 単押しパススルー（他キーと併用せずに離した場合のみ元キーを 1 回送出）
 vk1C::Send("{Blind}{vk1C}")
 vk1D::Send("{Blind}{vk1D}")
+
+; 状態 00（通常）: CapsLock -> Backspace（Ctrl 併用で単語削除）
+*sc03A::Send("{Blind}{Backspace}")
+
+; 状態 01（変換ホールド・無変換非押下）: 基本カーソル移動（Shift / Ctrl 併用対応）
+#HotIf !GetKeyState("vk1D", "P")
+vk1C & sc017::Send("{Blind}{Up}")     ; I -> Up
+vk1C & sc024::Send("{Blind}{Left}")   ; J -> Left
+vk1C & sc025::Send("{Blind}{Down}")   ; K -> Down
+vk1C & sc026::Send("{Blind}{Right}")  ; L -> Right
+vk1C & sc016::Send("{Blind}{Home}")   ; U -> Home
+vk1C & sc018::Send("{Blind}{End}")    ; O -> End
+#HotIf
