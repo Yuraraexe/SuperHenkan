@@ -1,0 +1,17 @@
+# OS / Explorer
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary / Logs / Local build artifacts
+*.tmp
+*.log
+*.exe
+dist/
