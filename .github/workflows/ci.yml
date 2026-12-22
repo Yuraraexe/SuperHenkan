@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ahk:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    env:
+      AHK_VERSION: 2.0.35
+      AHK_SHA256: d7f5b40cfadcdab20cf3f1534d0a27bc7cc1a269731e4c4dad8525ca018f1e45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup AutoHotkey v2
+        shell: pwsh
+        run: |
+          $zip = Join-Path $env:RUNNER_TEMP "AutoHotkey_$($env:AHK_VERSION).zip"
+          $dir = Join-Path $env:RUNNER_TEMP "ahk"
+          $url = "https://github.com/AutoHotkey/AutoHotkey/releases/download/v$($env:AHK_VERSION)/AutoHotkey_$($env:AHK_VERSION).zip"
+          Invoke-WebRequest -Uri $url -OutFile $zip
+          $actual = (Get-FileHash -Path $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($actual -ne $env:AHK_SHA256) {
+            throw "SHA256 mismatch: expected $($env:AHK_SHA256), got $actual"
+          }
+          Expand-Archive -Path $zip -DestinationPath $dir -Force
+          if (-not (Test-Path (Join-Path $dir "AutoHotkey64.exe"))) {
+            throw "AutoHotkey64.exe not found in extracted archive."
+          }
+
+      - name: Validate SuperHenkan.ahk
+        shell: pwsh
+        run: |
+          $ahk = Join-Path $env:RUNNER_TEMP "ahk\AutoHotkey64.exe"
+          if (-not (Test-Path "SuperHenkan.ahk")) {
+            Write-Host "SuperHenkan.ahk not found yet; skipping syntax validation."
+            exit 0
+          }
+          $out = Join-Path $env:RUNNER_TEMP "ahk-stdout.txt"
+          $err = Join-Path $env:RUNNER_TEMP "ahk-stderr.txt"
+          $proc = Start-Process -FilePath $ahk `
+            -ArgumentList @('/ErrorStdOut=UTF-8', '/validate', 'SuperHenkan.ahk') `
+            -NoNewWindow -Wait -PassThru `
+            -RedirectStandardOutput $out -RedirectStandardError $err
+          if (Test-Path $out) { Get-Content $out }
+          if (Test-Path $err) { Get-Content $err }
+          if ($proc.ExitCode -ne 0) {
+            Write-Host "::error::AutoHotkey v2 validation failed with exit code $($proc.ExitCode)."
+            exit $proc.ExitCode
+          }
