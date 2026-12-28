@@ -29,4 +29,8 @@ vk1C & sc025::Send("{Blind}{Down}")   ; K -> Down
 vk1C & sc026::Send("{Blind}{Right}")  ; L -> Right
 vk1C & sc016::Send("{Blind}{Home}")   ; U -> Home
 vk1C & sc018::Send("{Blind}{End}")    ; O -> End
+
+; 状態 01: タブ操作（Google Chrome を主想定。Shift 併用でタブの順序移動）
+vk1C & sc01E::Send(GetKeyState("Shift") ? "{Blind}^+{PgUp}" : "{Blind}^+{Tab}")  ; A -> 前のタブ / Shift+A -> タブを前へ移動
+vk1C & sc020::Send(GetKeyState("Shift") ? "{Blind}^+{PgDn}" : "{Blind}^{Tab}")   ; D -> 次のタブ / Shift+D -> タブを後ろへ移動
 #HotIf
