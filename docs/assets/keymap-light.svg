@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 684" width="1152" height="684" role="img" aria-labelledby="title desc">
+  <title id="title">SuperHenkan の JIS キーマップ</title>
+  <desc id="desc">変換を押しながら I/J/K/L で矢印、U/O で Home/End、A/D でタブ切替、Shift+A/D でタブの順序移動。CapsLock は通常 Backspace、無変換を押しながらだと Delete。</desc>
+  <style>
+    text { font: 16px "Segoe UI", "Yu Gothic UI", "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", Meiryo, sans-serif; }
+    .b { font-weight: 600; }
+    .c { text-anchor: middle; }
+    .h { font-size: 18px; }
+    .thumb-label { font-size: 20px; }
+    .text { fill: #1f2328; }
+    .muted { fill: #59636e; }
+    .panel { fill: #f6f8fa; stroke: #d0d7de; }
+    .k { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.5; }
+    .normal { fill: #dafbe1; stroke: #1a7f37; stroke-width: 1.5; }
+    .move { fill: #ddf4ff; stroke: #0969da; stroke-width: 1.5; }
+    .delete { fill: #fff1e5; stroke: #bc4c00; stroke-width: 1.5; }
+    .thumb { stroke-width: 3; }
+    .nt { fill: #0f5323; }
+    .mt { fill: #0a3069; }
+    .dt { fill: #762c00; }
+    .arrow { fill: none; stroke: #0a3069; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect class="panel" x="0.5" y="0.5" width="1151" height="683" rx="14"/>
+  <!-- 1 段目 -->
+  <rect class="k" x="39" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="72" y="82">半/全</text>
+  <rect class="k" x="111" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="144" y="82">1</text>
+  <rect class="k" x="183" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="216" y="82">2</text>
+  <rect class="k" x="255" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="288" y="82">3</text>
+  <rect class="k" x="327" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="360" y="82">4</text>
+  <rect class="k" x="399" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="432" y="82">5</text>
+  <rect class="k" x="471" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="504" y="82">6</text>
+  <rect class="k" x="543" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="576" y="82">7</text>
+  <rect class="k" x="615" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="648" y="82">8</text>
+  <rect class="k" x="687" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="720" y="82">9</text>
+  <rect class="k" x="759" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="792" y="82">0</text>
+  <rect class="k" x="831" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="864" y="82">-</text>
+  <rect class="k" x="903" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="936" y="82">^</text>
+  <rect class="k" x="975" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="1008" y="82">¥</text>
+  <rect class="k" x="1047" y="39" width="66" height="74" rx="8"/>
+  <text class="muted c" x="1080" y="82">BS</text>
+  <!-- 2 段目 -->
+  <rect class="k" x="39" y="119" width="102" height="74" rx="8"/>
+  <text class="muted c" x="90" y="162">Tab</text>
+  <rect class="k" x="147" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="180" y="162">Q</text>
+  <rect class="k" x="219" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="252" y="162">W</text>
+  <rect class="k" x="291" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="324" y="162">E</text>
+  <rect class="k" x="363" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="396" y="162">R</text>
+  <rect class="k" x="435" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="468" y="162">T</text>
+  <rect class="k" x="507" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="540" y="162">Y</text>
+  <rect class="move" x="579" y="119" width="66" height="74" rx="8"/>
+  <text class="mt b" x="589" y="141">U</text>
+  <text class="mt b c" x="612" y="172">Home</text>
+  <rect class="move" x="651" y="119" width="66" height="74" rx="8"/>
+  <text class="mt b" x="661" y="141">I</text>
+  <path class="arrow" transform="translate(688 164) rotate(270)" d="M-13 0H12M3 -9L12 0L3 9"/>
+  <rect class="move" x="723" y="119" width="66" height="74" rx="8"/>
+  <text class="mt b" x="733" y="141">O</text>
+  <text class="mt b c" x="756" y="172">End</text>
+  <rect class="k" x="795" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="828" y="162">P</text>
+  <rect class="k" x="867" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="900" y="162">@</text>
+  <rect class="k" x="939" y="119" width="66" height="74" rx="8"/>
+  <text class="muted c" x="972" y="162">[</text>
+  <!-- 3 段目 -->
+  <rect class="k" x="39" y="199" width="120" height="74" rx="8"/>
+  <text class="text b c" x="99" y="217">CapsLock</text>
+  <rect class="normal" x="43" y="223" width="112" height="21" rx="4"/>
+  <text class="nt b c" x="99" y="239">Backspace</text>
+  <rect class="delete" x="43" y="247" width="112" height="21" rx="4"/>
+  <text class="dt b c" x="99" y="263">Delete</text>
+  <rect class="move" x="165" y="199" width="66" height="74" rx="8"/>
+  <text class="mt b" x="175" y="221">A</text>
+  <text class="mt b c" x="198" y="241">前の</text>
+  <text class="mt b c" x="198" y="262">タブ</text>
+  <rect class="k" x="237" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="270" y="242">S</text>
+  <rect class="move" x="309" y="199" width="66" height="74" rx="8"/>
+  <text class="mt b" x="319" y="221">D</text>
+  <text class="mt b c" x="342" y="241">次の</text>
+  <text class="mt b c" x="342" y="262">タブ</text>
+  <rect class="k" x="381" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="414" y="242">F</text>
+  <rect class="k" x="453" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="486" y="242">G</text>
+  <rect class="k" x="525" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="558" y="242">H</text>
+  <rect class="move" x="597" y="199" width="66" height="74" rx="8"/>
+  <text class="mt b" x="607" y="221">J</text>
+  <path class="arrow" transform="translate(634 244) rotate(180)" d="M-13 0H12M3 -9L12 0L3 9"/>
+  <rect class="move" x="669" y="199" width="66" height="74" rx="8"/>
+  <text class="mt b" x="679" y="221">K</text>
+  <path class="arrow" transform="translate(706 244) rotate(90)" d="M-13 0H12M3 -9L12 0L3 9"/>
+  <rect class="move" x="741" y="199" width="66" height="74" rx="8"/>
+  <text class="mt b" x="751" y="221">L</text>
+  <path class="arrow" transform="translate(778 244) rotate(0)" d="M-13 0H12M3 -9L12 0L3 9"/>
+  <rect class="k" x="813" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="846" y="242">;</text>
+  <rect class="k" x="885" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="918" y="242">:</text>
+  <rect class="k" x="957" y="199" width="66" height="74" rx="8"/>
+  <text class="muted c" x="990" y="242">]</text>
+  <path class="k" d="M1019 119H1105a8 8 0 0 1 8 8V265a8 8 0 0 1 -8 8H1037a8 8 0 0 1 -8 -8V193H1019a8 8 0 0 1 -8 -8V127a8 8 0 0 1 8 -8Z"/>
+  <text class="muted c" x="1071" y="202">Enter</text>
+  <!-- 4 段目 -->
+  <rect class="k" x="39" y="279" width="156" height="74" rx="8"/>
+  <text class="muted c" x="117" y="322">Shift</text>
+  <rect class="k" x="201" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="234" y="322">Z</text>
+  <rect class="k" x="273" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="306" y="322">X</text>
+  <rect class="k" x="345" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="378" y="322">C</text>
+  <rect class="k" x="417" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="450" y="322">V</text>
+  <rect class="k" x="489" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="522" y="322">B</text>
+  <rect class="k" x="561" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="594" y="322">N</text>
+  <rect class="k" x="633" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="666" y="322">M</text>
+  <rect class="k" x="705" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="738" y="322">,</text>
+  <rect class="k" x="777" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="810" y="322">.</text>
+  <rect class="k" x="849" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="882" y="322">/</text>
+  <rect class="k" x="921" y="279" width="66" height="74" rx="8"/>
+  <text class="muted c" x="954" y="322">\</text>
+  <rect class="k" x="993" y="279" width="120" height="74" rx="8"/>
+  <text class="muted c" x="1053" y="322">Shift</text>
+  <!-- 5 段目 -->
+  <rect class="k" x="39" y="359" width="102" height="74" rx="8"/>
+  <text class="muted c" x="90" y="402">Ctrl</text>
+  <rect class="k" x="147" y="359" width="66" height="74" rx="8"/>
+  <text class="muted c" x="180" y="402">Win</text>
+  <rect class="k" x="219" y="359" width="84" height="74" rx="8"/>
+  <text class="muted c" x="261" y="402">Alt</text>
+  <rect class="delete thumb" x="309" y="359" width="84" height="74" rx="8"/>
+  <text class="dt b c thumb-label" x="351" y="392">無変換</text>
+  <text class="dt c" x="351" y="416">削除</text>
+  <rect class="k" x="399" y="359" width="192" height="74" rx="8"/>
+  <rect class="move thumb" x="597" y="359" width="84" height="74" rx="8"/>
+  <text class="mt b c thumb-label" x="639" y="392">変換</text>
+  <text class="mt c" x="639" y="416">移動・タブ</text>
+  <rect class="k" x="687" y="359" width="84" height="74" rx="8"/>
+  <text class="muted c" x="729" y="402">かな</text>
+  <rect class="k" x="777" y="359" width="84" height="74" rx="8"/>
+  <text class="muted c" x="819" y="402">Alt</text>
+  <rect class="k" x="867" y="359" width="66" height="74" rx="8"/>
+  <text class="muted c" x="900" y="402">Win</text>
+  <rect class="k" x="939" y="359" width="66" height="74" rx="8"/>
+  <text class="muted c" x="972" y="402">Menu</text>
+  <rect class="k" x="1011" y="359" width="102" height="74" rx="8"/>
+  <text class="muted c" x="1062" y="402">Ctrl</text>
+  <!-- 凡例 -->
+  <rect class="k" x="39" y="458" width="303" height="196" rx="10"/>
+  <rect class="normal" x="55" y="472" width="38" height="26" rx="6"/>
+  <text class="nt b c" x="74" y="491">00</text>
+  <text class="text b h" x="105" y="492">通常</text>
+  <text class="muted" x="55" y="530">CapsLock</text>
+  <text class="text b" x="185" y="530">Backspace</text>
+  <text class="muted" x="55" y="562">Ctrl + CapsLock</text>
+  <text class="text b" x="185" y="562">前の単語を削除</text>
+  <text class="muted" x="55" y="594">親指キー単押し</text>
+  <text class="text b" x="185" y="594">元のキーのまま</text>
+  <rect class="k" x="354" y="458" width="444" height="196" rx="10"/>
+  <rect class="move" x="370" y="472" width="38" height="26" rx="6"/>
+  <text class="mt b c" x="389" y="491">01</text>
+  <text class="text b h" x="420" y="492">変換 を押しながら</text>
+  <text class="muted" x="370" y="530">I / J / K / L</text>
+  <text class="text b" x="506" y="530">↑ / ← / ↓ / →</text>
+  <text class="muted" x="370" y="562">U / O</text>
+  <text class="text b" x="506" y="562">Home / End</text>
+  <text class="muted" x="370" y="594">A / D</text>
+  <text class="text b" x="506" y="594">前のタブ / 次のタブ</text>
+  <text class="muted" x="370" y="626">Shift + A / D</text>
+  <text class="text b" x="506" y="626">タブを前 / 後ろへ移動</text>
+  <rect class="k" x="810" y="458" width="303" height="196" rx="10"/>
+  <rect class="delete" x="826" y="472" width="38" height="26" rx="6"/>
+  <text class="dt b c" x="845" y="491">10</text>
+  <text class="text b h" x="876" y="492">無変換 を押しながら</text>
+  <text class="muted" x="826" y="530">CapsLock</text>
+  <text class="text b" x="956" y="530">Delete</text>
+  <text class="muted" x="826" y="562">Ctrl + CapsLock</text>
+  <text class="text b" x="956" y="562">後ろの単語を削除</text>
+</svg>
