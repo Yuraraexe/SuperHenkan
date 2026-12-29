@@ -4,11 +4,13 @@ JIS 配列キーボードの「変換」「無変換」を Super 修飾キーに
 
 あまり使用されないこれらのキーを、ホームポジションから手を離さずに操作をするためのショートカットに活用することを目的としています。
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/keymap-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/keymap-light.svg">
   <img alt="JIS キーマップ図。変換を押しながら I/J/K/L で矢印、U/O で Home/End、A/D でタブ切替。CapsLock は通常 Backspace、無変換を押しながらだと Delete。" src="docs/assets/keymap-light.svg">
 </picture>
+</p>
 
 - **`変換` を押しながら**: カーソル移動とタブ操作
 - **`無変換` を押しながら**: 後方削除
